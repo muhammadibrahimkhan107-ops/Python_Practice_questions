@@ -1,0 +1,3 @@
+Python is part of the winning formula for productivity, software quality, 
+and maintainability at many companies and institutions around the world.
+Here are real-life python success stories, classified by application domain.
